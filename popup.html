@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  body { width: 210px; margin: 0; padding: 16px; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; color: #1f2329; background: #fff; }
+  .hd { font-size: 15px; font-weight: 600; margin-bottom: 14px; }
+  .switch-row { display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; background: #f7f8fa; border-radius: 10px; }
+  .switch-row b { font-size: 13px; }
+  .sw { position: relative; width: 42px; height: 23px; }
+  .sw input { opacity: 0; width: 0; height: 0; }
+  .slider { position: absolute; inset: 0; background: #d0d3d9; border-radius: 999px; cursor: pointer; transition: .2s; }
+  .slider::before { content: ""; position: absolute; width: 17px; height: 17px; left: 3px; top: 3px; background: #fff; border-radius: 50%; transition: .2s; box-shadow: 0 1px 3px rgba(0,0,0,.2); }
+  .sw input:checked + .slider { background: #4d6bfe; }
+  .sw input:checked + .slider::before { transform: translateX(19px); }
+</style>
+</head>
+<body>
+  <div class="hd">HumanWriting</div>
+  <div class="switch-row">
+    <b>开启</b>
+    <label class="sw"><input type="checkbox" id="p-toggle"><span class="slider"></span></label>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

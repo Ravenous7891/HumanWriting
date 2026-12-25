@@ -1,0 +1,17 @@
+#deai-toggle {
+  position: fixed; right: 20px; bottom: 24px; z-index: 2147483000;
+  display: flex; align-items: center; gap: 8px;
+  padding: 7px 13px; border-radius: 999px;
+  font-size: 13px; font-weight: 600; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+  cursor: pointer; user-select: none;
+  box-shadow: 0 4px 16px rgba(0,0,0,.14);
+  transition: all .18s;
+}
+#deai-toggle .deai-state {
+  font-size: 11px; font-weight: 500; padding: 1px 7px; border-radius: 999px;
+  background: rgba(255,255,255,.28);
+}
+#deai-toggle.off { background: #f2f3f5; color: #6b7280; border: 1px solid #e5e6eb; }
+#deai-toggle.off:hover { background: #e9ebef; }
+#deai-toggle.on { background: #4d6bfe; color: #fff; border: 1px solid #4d6bfe; }
+#deai-toggle.on:hover { background: #3b57e6; }
