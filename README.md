@@ -1,0 +1,2 @@
+# HumanWriting
+用于去除deepseek网页端生成文本的AI味的浏览器插件
