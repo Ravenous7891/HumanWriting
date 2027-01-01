@@ -1,14 +1,24 @@
 {
   "manifest_version": 3,
   "name": "HumanWriting",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "permissions": [
     "activeTab",
     "storage",
     "scripting"
   ],
   "host_permissions": [
-    "https://chat.deepseek.com/*"
+    "https://chat.deepseek.com/*",
+    "https://kimi.moonshot.cn/*",
+    "https://www.kimi.com/*",
+    "https://tongyi.aliyun.com/*",
+    "https://chat.qwen.ai/*",
+    "https://www.qwen.ai/*",
+    "https://www.qianwen.com/*",
+    "https://qianwen.com/*",
+    "https://chat2.qianwen.com/*",
+    "https://kimi.com/*",
+    "https://moonshot.cn/*"
   ],
   "icons": {
     "128": "icons/icon128.png"
@@ -21,18 +31,38 @@
   "content_scripts": [
     {
       "matches": [
-        "https://chat.deepseek.com/*"
+        "https://chat.deepseek.com/*",
+        "https://kimi.moonshot.cn/*",
+        "https://www.kimi.com/*",
+        "https://tongyi.aliyun.com/*",
+        "https://chat.qwen.ai/*",
+        "https://www.qwen.ai/*",
+        "https://www.qianwen.com/*",
+        "https://qianwen.com/*",
+        "https://chat2.qianwen.com/*",
+        "https://kimi.com/*",
+        "https://moonshot.cn/*"
       ],
       "js": [
         "inject.js"
       ],
       "run_at": "document_start",
       "world": "MAIN",
-      "all_frames": false
+      "all_frames": true
     },
     {
       "matches": [
-        "https://chat.deepseek.com/*"
+        "https://chat.deepseek.com/*",
+        "https://kimi.moonshot.cn/*",
+        "https://www.kimi.com/*",
+        "https://tongyi.aliyun.com/*",
+        "https://chat.qwen.ai/*",
+        "https://www.qwen.ai/*",
+        "https://www.qianwen.com/*",
+        "https://qianwen.com/*",
+        "https://chat2.qianwen.com/*",
+        "https://kimi.com/*",
+        "https://moonshot.cn/*"
       ],
       "js": [
         "content.js"
@@ -41,7 +71,7 @@
         "styles.css"
       ],
       "run_at": "document_idle",
-      "all_frames": false
+      "all_frames": true
     }
   ]
 }
