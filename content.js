@@ -54,6 +54,7 @@
   window.addEventListener("load", notifyMain);
   setTimeout(notifyMain, 300);
 
+  try { console.log("[HumanWriting] 扩展脚本已加载: " + location.host + " | 开关状态: " + (enabled ? "开" : "关")); } catch (e) {}
   buildToggle();
   renderToggle();
 })();
